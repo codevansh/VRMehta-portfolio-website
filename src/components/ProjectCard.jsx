@@ -1,30 +1,44 @@
-import { Link } from 'react-router-dom'
+import { Link } from "react-router-dom";
+import ProjectImage from "./ProjectImage";
 
 export default function ProjectCard({ project, index }) {
   return (
-    <article className="project-card" style={{ '--card-order': index }}>
-      <Link className={`project-art art-${project.tone}`} to={`/projects/${project.slug}`} aria-label={`View ${project.title} details`}>
-        <span className="art-index">PROJECT / {String(index + 1).padStart(2, '0')}</span>
-        <span className="art-symbol">{project.icon}</span>
-        <span className="art-caption">{project.eyebrow}</span>
-        <span className="art-arrow">↗</span>
+    <article
+      className={`project-card${project.featured ? " is-featured" : ""}`}
+      style={{ "--card-order": index }}
+    >
+      <Link
+        className={`project-art art-${project.tone}`}
+        to={`/projects/${project.slug}`}
+        aria-label={`View ${project.title} details`}
+      >
+        <ProjectImage project={project} className="project-art-image" />
       </Link>
       <div className="project-body">
-        <p className="project-category">{project.category}</p>
+        <div className="project-meta">
+          <p className="project-category">{project.category}</p>
+          {project.featured && <span className="featured-label">Featured</span>}
+        </div>
         <h3>{project.title}</h3>
         <p className="project-description">{project.description}</p>
         <div className="tag-row">
-          {project.tags.map(tag => <span className="tag" key={tag}>{tag}</span>)}
+          {project.tags.map((tag) => (
+            <span className="tag" key={tag}>
+              {tag}
+            </span>
+          ))}
         </div>
         <div className="project-actions">
           <Link className="text-link" to={`/projects/${project.slug}`}>
-            View details <span>↗</span>
+            View project details <span>↗</span>
           </Link>
-          <a className="icon-link" href="https://github.com/" target="_blank" rel="noreferrer" aria-label={`Find ${project.title} on GitHub`}>
-            GH ↗
-          </a>
+          <span
+            className={`status-label status-${project.status.toLowerCase().replaceAll(" ", "-")}`}
+          >
+            {project.status}
+          </span>
         </div>
       </div>
     </article>
-  )
+  );
 }
