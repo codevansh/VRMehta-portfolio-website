@@ -1,6 +1,28 @@
+// Web Development Project Banners
+import FullStackEcomImage from '../background_image_for_projects/FullStackEcomImage.png'
+import PingupImage from '../background_image_for_projects/PingUp Neon Social Network.png'
+import Frigga from '../background_image_for_projects/eventBookingSystem.png'
+
+// Data Science Project Banners
 import telecomImage from "../background_image_for_projects/telecomm project.png"
 import customerSegmentation from '../background_image_for_projects/customerSegmentation.png'
+import MumbaiHousePricePredictor from '../background_image_for_projects/PricePredictor.png'
+import DiabetesPredictor from '../background_image_for_projects/HealthChecker.png'
+
+// Machine Learning & AI Project Banners
+import NexStoreAI from '../background_image_for_projects/NexStore.png'
+import ContractIntelligence from '../background_image_for_projects/ContractIntelligence.png'
+
+// Automation Project Banners
+import AutomaticMarksEntrySystem from '../background_image_for_projects/MarksEntrySystem.png'
+
+// College Projects Banners
+import GovernmentSchemeProject from '../background_image_for_projects/Scheme.png'
+import AiBasedEmergencyResponder from '../background_image_for_projects/Alert.png'
+import MinutesOfMeeting from '../background_image_for_projects/M-O-M.png'
+
 export const projects = [
+  // Web Development Projects
   {
     slug: "full-stack-e-commerce",
     title: "Full Stack E-Commerce Project",
@@ -12,6 +34,7 @@ export const projects = [
     tone: "clay",
     icon: "↗",
     status: "Completed",
+    image: FullStackEcomImage,
     overview:
       "A full stack storefront designed to make browsing and purchasing feel simple from the first click to checkout.",
     problem:
@@ -40,6 +63,7 @@ export const projects = [
     tone: "olive",
     icon: "✳",
     status: "Completed",
+    image: PingupImage,
     overview:
       "PingUp is a social media application focused on a clean, approachable way to share updates and connect with others.",
     problem:
@@ -57,6 +81,41 @@ export const projects = [
     contribution:
       "Built application features and shaped the product experience.",
   },
+  {
+    slug: "frigga-event-booking-system",
+    title: "Event Booking System",
+    category: "Web Development",
+    eyebrow: "Full Stack · Frigga Technical Assessment",
+    description:
+      "A full-stack event booking application built for a company-assigned technical assessment.",
+    tags: ["Full Stack", "Authentication", "Protected Routes"],
+    tone: "sand",
+    icon: "◫",
+    status: "Completed",
+    image: Frigga,
+    featured: true,
+    overview:
+      "A full-stack event booking application developed as part of a company-assigned technical assessment with a 72-hour submission deadline.",
+    problem:
+      "Applicants needed to demonstrate an end-to-end event discovery and booking workflow within a strict 72-hour technical assessment window.",
+    objectives: [
+      "Implement user authentication",
+      "Build application routing with protected routes",
+      "Deliver the event booking workflow",
+    ],
+    features: [
+      "User authentication",
+      "Application routing",
+      "Protected routes",
+      "Event booking functionality",
+    ],
+    contribution:
+      "Built the technical assessment application and implemented the available end-to-end booking and account workflows.",
+    assessmentNote:
+      "Technical assessment project; this is not employment or internship experience.",
+  },
+
+  // Data Science Projects
   {
     slug: "telecom-churn-prediction",
     title: "Telecom Churn Prediction",
@@ -97,6 +156,7 @@ export const projects = [
     tone: "clay",
     icon: "⌂",
     status: "Completed",
+    image: MumbaiHousePricePredictor,
     overview:
       "A prediction project exploring how property characteristics and location relate to Mumbai housing prices.",
     problem:
@@ -120,7 +180,8 @@ export const projects = [
     tags: ["Python", "Pandas", "Scikit-learn"],
     tone: "olive",
     icon: "+",
-    status: "Experimental",
+    status: "Completed",
+    image: DiabetesPredictor,
     overview:
       "A learning project that applies classification to health indicators and presents results in an approachable way.",
     problem:
@@ -139,6 +200,39 @@ export const projects = [
       "Created the data science workflow and connected model predictions to a user-oriented concept.",
   },
   {
+    slug: "customer-intelligence-segmentation",
+    title: "Customer Intelligence & Segmentation System",
+    category: "Data Science",
+    eyebrow: "Customer analytics · RFM",
+    description:
+      "A customer analytics system using RFM analysis to explore purchasing behavior, customer segments, and revenue distribution.",
+    tags: ["Python", "Pandas", "NumPy", "Scikit-learn", "Matplotlib"],
+    tone: "olive",
+    icon: "◌",
+    status: "Completed",
+    image: customerSegmentation,
+    featured: true,
+    overview:
+      "An analysis of the UCI Online Retail dataset using Recency, Frequency, and Monetary metrics to understand customer value and revenue contribution.",
+    problem:
+      "Retail transaction data can obscure purchasing patterns and the customers contributing most to revenue.",
+    objectives: [
+      "Clean and preprocess customer transaction data",
+      "Calculate RFM metrics and define segments",
+      "Analyze revenue contribution and Pareto distribution",
+    ],
+    features: [
+      "Customer data preparation",
+      "RFM analysis and segmentation",
+      "Revenue contribution and behavior insights",
+    ],
+    contribution:
+      "Project implementation details are not documented in this portfolio repository.",
+    dataset: "UCI Online Retail",
+  },
+
+  // Machine Learning & AI Projects
+  {
     slug: "nexstore-ai",
     title: "NexStore.AI — Retail Analytics & AI",
     category: "Machine Learning & AI",
@@ -149,6 +243,7 @@ export const projects = [
     tone: "sand",
     icon: "◈",
     status: "In Progress",
+    image: NexStoreAI,
     featured: true,
     overview:
       "NexStore.AI explores how analytics and AI can help retailers understand their operations and customers.",
@@ -168,6 +263,77 @@ export const projects = [
       "Contributed to the project concept and applied analytics direction.",
   },
   {
+    slug: "contract-intelligence-risk-scoring",
+    title: "AI-Powered Contract Intelligence & Risk Scoring",
+    category: "Machine Learning & AI",
+    eyebrow: "Legal technology · NLP",
+    description:
+      "An AI-powered contract analysis system for extracting document text, identifying legal information, and assessing potential risks.",
+    tags: [
+      "Python",
+      "FastAPI",
+      "PyMuPDF",
+      "Tesseract",
+      "NLP",
+      "NER",
+      "Legal-RoBERTa",
+      "spaCy",
+    ],
+    tone: "sand",
+    icon: "§",
+    status: "Completed",
+    image: ContractIntelligence,
+    featured: true,
+    overview:
+      "A contract intelligence project exploring document processing and language technologies to help surface key information and potential risk.",
+    problem:
+      "Reviewing complex agreements requires finding relevant clauses and entities across lengthy documents.",
+    objectives: [
+      "Extract text from digital and scanned PDFs",
+      "Identify entities and classify legal clauses",
+      "Analyze contract content for potential risk",
+    ],
+    features: [
+      "PDF text extraction with PyMuPDF",
+      "OCR with Tesseract",
+      "Clause classification, entity recognition, semantic analysis, and risk scoring",
+    ],
+    contribution:
+      "Contributing to the project through data science and machine learning work; implementation details remain in progress.",
+  },
+
+  // Automation Projects
+  {
+    slug: "automatic-marks-entry-v1",
+    title: "Automatic Marks Entry System — V1",
+    category: "Automation",
+    eyebrow: "Education · Automation",
+    description:
+      "V1 of a system designed to automate the marks entry process for academic assessments.",
+    tags: ["Automation", "Academic Assessments", "V1"],
+    tone: "clay",
+    icon: "✓",
+    status: "Completed",
+    image: AutomaticMarksEntrySystem,
+    featured: true,
+    overview:
+      "A first-version system developed to automate the marks entry process for academic assessments.",
+    problem:
+      "Recording assessment marks can require repetitive manual entry and is prone to avoidable mistakes.",
+    objectives: [
+      "Automate the marks entry workflow",
+      "Deliver the first usable system version",
+    ],
+    features: [
+      "Automated academic marks entry workflow",
+      "Completed first implementation version",
+    ],
+    contribution:
+      "Developed the first version of the marks entry system. Implementation details and screenshots are awaiting source documentation.",
+  },
+
+  // College Projects
+  {
     slug: "ai-government-scheme-project",
     title: "AI Government Scheme Project",
     category: "College Projects",
@@ -178,6 +344,7 @@ export const projects = [
     tone: "olive",
     icon: "⌘",
     status: "In Progress",
+    image: GovernmentSchemeProject,
     overview:
       "An AI-assisted scheme discovery concept designed to make public information easier to navigate.",
     problem:
@@ -204,7 +371,8 @@ export const projects = [
     tags: ["AI", "Python", "Full stack"],
     tone: "clay",
     icon: "↗",
-    status: "completed",
+    status: "Completed",
+    image: AiBasedEmergencyResponder,
     featured: true,
     overview:
       "A college project exploring how AI and software can support faster emergency response coordination.",
@@ -223,134 +391,6 @@ export const projects = [
     contribution: "Contributed to the system concept and application workflow.",
   },
   {
-    slug: "customer-intelligence-segmentation",
-    title: "Customer Intelligence & Segmentation System",
-    category: "Data Science",
-    eyebrow: "Customer analytics · RFM",
-    description:
-      "A customer analytics system using RFM analysis to explore purchasing behavior, customer segments, and revenue distribution.",
-    tags: ["Python", "Pandas", "NumPy", "Scikit-learn", "Matplotlib"],
-    tone: "olive",
-    icon: "◌",
-    image: customerSegmentation,
-    status: "completed",
-    featured: true,
-    overview:
-      "An analysis of the UCI Online Retail dataset using Recency, Frequency, and Monetary metrics to understand customer value and revenue contribution.",
-    problem:
-      "Retail transaction data can obscure purchasing patterns and the customers contributing most to revenue.",
-    objectives: [
-      "Clean and preprocess customer transaction data",
-      "Calculate RFM metrics and define segments",
-      "Analyze revenue contribution and Pareto distribution",
-    ],
-    features: [
-      "Customer data preparation",
-      "RFM analysis and segmentation",
-      "Revenue contribution and behavior insights",
-    ],
-    contribution:
-      "Project implementation details are not documented in this portfolio repository.",
-    dataset: "UCI Online Retail",
-  },
-  {
-    slug: "contract-intelligence-risk-scoring",
-    title: "AI-Powered Contract Intelligence & Risk Scoring",
-    category: "Machine Learning & AI",
-    eyebrow: "Legal technology · NLP",
-    description:
-      "An AI-powered contract analysis system for extracting document text, identifying legal information, and assessing potential risks.",
-    tags: [
-      "Python",
-      "FastAPI",
-      "PyMuPDF",
-      "Tesseract",
-      "NLP",
-      "NER",
-      "Legal-RoBERTa",
-      "spaCy",
-    ],
-    tone: "sand",
-    icon: "§",
-    status: "completed",
-    featured: true,
-    overview:
-      "A contract intelligence project exploring document processing and language technologies to help surface key information and potential risk.",
-    problem:
-      "Reviewing complex agreements requires finding relevant clauses and entities across lengthy documents.",
-    objectives: [
-      "Extract text from digital and scanned PDFs",
-      "Identify entities and classify legal clauses",
-      "Analyze contract content for potential risk",
-    ],
-    features: [
-      "PDF text extraction with PyMuPDF",
-      "OCR with Tesseract",
-      "Clause classification, entity recognition, semantic analysis, and risk scoring",
-    ],
-    contribution:
-      "Contributing to the project through data science and machine learning work; implementation details remain in progress.",
-  },
-  {
-    slug: "automatic-marks-entry-v1",
-    title: "Automatic Marks Entry System — V1",
-    category: "Automation",
-    eyebrow: "Education · Automation",
-    description:
-      "V1 of a system designed to automate the marks entry process for academic assessments.",
-    tags: ["Automation", "Academic Assessments", "V1"],
-    tone: "clay",
-    icon: "✓",
-    status: "Completed",
-    featured: true,
-    overview:
-      "A first-version system developed to automate the marks entry process for academic assessments.",
-    problem:
-      "Recording assessment marks can require repetitive manual entry and is prone to avoidable mistakes.",
-    objectives: [
-      "Automate the marks entry workflow",
-      "Deliver the first usable system version",
-    ],
-    features: [
-      "Automated academic marks entry workflow",
-      "Completed first implementation version",
-    ],
-    contribution:
-      "Developed the first version of the marks entry system. Implementation details and screenshots are awaiting source documentation.",
-  },
-  {
-    slug: "frigga-event-booking-system",
-    title: "Event Booking System",
-    category: "Web Development",
-    eyebrow: "Full Stack · Frigga Technical Assessment",
-    description:
-      "A full-stack event booking application built for a company-assigned technical assessment.",
-    tags: ["Full Stack", "Authentication", "Protected Routes"],
-    tone: "sand",
-    icon: "◫",
-    status: "Completed",
-    featured: true,
-    overview:
-      "A full-stack event booking application developed as part of a company-assigned technical assessment with a 72-hour submission deadline.",
-    problem:
-      "Applicants needed to demonstrate an end-to-end event discovery and booking workflow within a strict 72-hour technical assessment window.",
-    objectives: [
-      "Implement user authentication",
-      "Build application routing with protected routes",
-      "Deliver the event booking workflow",
-    ],
-    features: [
-      "User authentication",
-      "Application routing",
-      "Protected routes",
-      "Event booking functionality",
-    ],
-    contribution:
-      "Built the technical assessment application and implemented the available end-to-end booking and account workflows.",
-    assessmentNote:
-      "Technical assessment project; this is not employment or internship experience.",
-  },
-  {
     slug: "mom-generator",
     title: "Minutes of Meeting Generator",
     category: "College Projects",
@@ -360,7 +400,8 @@ export const projects = [
     tags: ["Meeting Documentation", "Automation"],
     tone: "olive",
     icon: "≡",
-    status: "Status not confirmed",
+    status: "Completed",
+    image: MinutesOfMeeting,
     featured: true,
     overview:
       "A Minutes of Meeting generation project designed to simplify the process of preparing structured meeting documentation.",

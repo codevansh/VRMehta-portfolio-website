@@ -1227,6 +1227,11 @@ textarea:focus-visible {
   overflow: hidden;
 }
 
+.detail-banner.project-image {
+  position: relative;
+  inset: auto;
+}
+
 .project-art-image img,
 .project-image img {
   width: 100%;
@@ -1240,7 +1245,7 @@ textarea:focus-visible {
 }
 
 .project-card:hover .project-art-image img,
-.detail-banner:hover .project-image img {
+.detail-banner.project-image:hover img {
   transform: scale(1.025);
   filter: saturate(1) contrast(1);
 }
