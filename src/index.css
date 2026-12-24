@@ -296,6 +296,7 @@ textarea:focus-visible {
 
 .hero-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 11px;
   margin-top: 25px;
 }
@@ -1396,7 +1397,7 @@ textarea:focus-visible {
   .hero {
     padding-block: 54px 57px;
     grid-template-columns: 1fr;
-    gap: 47px;
+    gap: 28px;
     min-height: auto;
   }
 

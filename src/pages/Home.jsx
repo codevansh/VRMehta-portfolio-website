@@ -6,8 +6,8 @@ import { categories, projects } from "../data/projects";
 import { skillGroups } from "../data/skills";
 
 const external = {
-  github: "https://github.com/",
-  linkedin: "https://linkedin.com/",
+  github: "https://github.com/codevansh",
+  linkedin: "https://linkedin.com/in/vanshrmehta",
 };
 
 function SectionHeading({ label, title, note }) {
@@ -43,6 +43,7 @@ function Hero() {
             <span>.</span>
           </h1>
           <p className="profile-title">Computer Engineering Undergraduate</p>
+          <p className="profile-title">Full Stack Developer and Data Scientist</p>
           <p className="profile-focus">
             Data Science
             <i>·</i>
@@ -84,6 +85,13 @@ function Hero() {
           </a>
           <a className="button button-light" href="#contact">
             Get in touch <span>↗</span>
+          </a>
+          <a
+            className="button button-light"
+            href="/resume.pdf"
+            download="Vansh-Mehta-Resume.pdf"
+          >
+            Download resume <span>↓</span>
           </a>
         </div>
         <div className="hero-footnote">
@@ -259,11 +267,18 @@ function Experience() {
 }
 
 function Contact() {
-  const [sent, setSent] = useState(false);
   function handleSubmit(event) {
     event.preventDefault();
-    setSent(true);
-    event.currentTarget.reset();
+    const formData = new FormData(event.currentTarget);
+    const name = formData.get("name")?.toString() ?? "";
+    const email = formData.get("email")?.toString() ?? "";
+    const message = formData.get("message")?.toString() ?? "";
+    const subject = `Portfolio inquiry from ${name}`;
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+
+    window.location.href = `mailto:vanshmehta0304@gmail.com?${new URLSearchParams(
+      { subject, body },
+    )}`;
   }
   return (
     <section className="contact-section" id="contact">
@@ -282,7 +297,7 @@ function Contact() {
             I'm always open to thoughtful conversations, interesting projects,
             and opportunities to learn together.
           </p>
-          <a className="email-link" href="mailto:vansh.mehta@example.com">
+          <a className="email-link" href="mailto:vanshmehta0304@gmail.com">
             vanshmehta0304@gmail.com
             <span>↗</span>
           </a>
@@ -329,12 +344,10 @@ function Contact() {
             />
           </label>
           <button className="button button-sand" type="submit">
-            {sent ? "Message noted âœ“" : "Send your message ↗"}
+            Open your email app ↗
           </button>
           <p className="form-note" aria-live="polite">
-            {sent
-              ? "Thanks for reaching out  this demo form is ready to connect to email."
-              : "This demo form does not send email yet."}
+            Your message will open in your email app, ready to send.
           </p>
         </form>
       </div>
